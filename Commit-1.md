@@ -1,4 +1,3 @@
-### Commit 1
 #### Za ovaj commit:
 Implementirano iscrtavanje drveta, kamenja i zelene povrsine za prvi nivo. Pri iscrtavanju drveca je koriscenja randomizovano generisanje sfera oko jedne fiksne sfere koriscenjem sfericnih koordinata. Implementirana rotacija kamere.
 ![](https://i.imgur.com/Hd4Or4V.png)
