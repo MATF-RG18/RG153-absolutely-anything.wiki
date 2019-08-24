@@ -1,0 +1,3 @@
+Implementirana kompletna logika za drugi nivo i dodato jos filmova za reference. Implementirana provera uslova za zavrsetak igre za oba nivoa koja ako je uspesna, triggeruje clip plane koji prelazi preko celog ekrana. Dodati detaljni komentari u kodu, kod segmentiran u 3 fajla. Implementirano restartovanje nivoa stiskanjem tastera 1 i 2. Ispisan celokupan Readme (sa lore-om naravno).
+
+![](https://i.imgur.com/dhMMNBR.png) 
